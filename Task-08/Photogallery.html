@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f2f2f2;
+        }
+
+        .gallery {
+            width: 600px;
+            margin: 35px auto;
+        }
+
+        .mainImage {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .thumbnails {
+            display: flex;
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .thumbnails img {
+            width: 25%;
+            height: 100px;
+            object-fit: cover;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .thumbnails img:hover {
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Photo Gallery</h1>
+
+    <div class="gallery">
+
+        <img
+            class="mainImage"
+            src="https://picsum.photos/id/1015/800/500"
+            alt="Selected Photo"
+        >
+
+        <div class="thumbnails">
+
+            <img src="https://picsum.photos/id/1015/800/500" alt="Photo 1">
+
+            <img src="https://picsum.photos/id/1016/800/500" alt="Photo 2">
+
+            <img src="https://picsum.photos/id/1018/800/500" alt="Photo 3">
+
+            <img src="https://picsum.photos/id/1020/800/500" alt="Photo 4">
+
+        </div>
+
+    </div>
+
+    <script>
+
+        let mainImage = document.querySelector(".mainImage");
+
+        let images = document.querySelectorAll(".thumbnails img");
+
+        images.forEach(function(image) {
+
+            image.addEventListener("click", function() {
+
+                mainImage.src = image.src;
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

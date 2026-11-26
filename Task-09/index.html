@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Promise Handling</title>
+</head>
+<body>
+
+    <h2>Fetch Server Information</h2>
+
+    <button onclick="fetchData()">Get Data</button>
+
+    <h3 id="result">Waiting for response...</h3>
+
+    <script>
+
+        function fetchData() {
+
+            document.getElementById("result").innerText =
+                "Loading data...";
+
+            let promise = new Promise((resolve, reject) => {
+
+                setTimeout(() => {
+
+                    let data = {
+                        id: 101,
+                        name: "Rahul",
+                        course: "Computer Science"
+                    };
+
+                    resolve(data);
+
+                }, 3000);
+
+            });
+
+            promise.then((data) => {
+
+                document.getElementById("result").innerText =
+                    "Received Data: " + JSON.stringify(data);
+
+                console.log(data);
+
+            }).catch((error) => {
+
+                console.log(error);
+
+            });
+
+        }
+
+    </script>
+
+</body>
+</html>
