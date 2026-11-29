@@ -1,0 +1,71 @@
+body {
+    background-color: #fff0f5;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.card {
+    background-color: white;
+    width: 320px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.balloons {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    color: #e75480;
+    font-size: 28px;
+}
+
+h2 {
+    color: #555;
+    font-size: 22px;
+}
+
+.cake {
+    font-size: 65px;
+    margin: 20px 0;
+}
+
+.wish {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+button {
+    background-color: #e75480;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #d6336c;
+}
+
+#message {
+    color: #e75480;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.footer {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #999;
+}
